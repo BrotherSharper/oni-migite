@@ -18,7 +18,7 @@ https://dnd-jp.com/wp-content/uploads/2025/07/LTP-Oni-no-Migite-complete.pdf
 3. 「ワールドを入手」をクリック
 4. 「URLを指定」欄に以下を入力:
    ```
-   https://github.com/BrotherSharper/oni-migite/releases/latest/download/world.json
+   https://github.com/BrotherSharper/oni-migite/releases/download/1.0/world.json
    ```
 5. 「インストール」をクリック
 
